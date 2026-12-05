@@ -1,5 +1,9 @@
 # FreeForGemNeb (ffgn) 1.0.13
 
+> **FreeForGemNeb (ffgn) is now part of FreeForGem.** NEB mining is built into the main miner [FreeForGem](https://github.com/pepsykolya/FreeForGem) (`--algo neb`), with all its features: FFGD management, auto-tuning, split, HiveOS integration and updates. This standalone miner gets no new releases (1.0.14 is the last); please switch to [FreeForGem releases](https://github.com/pepsykolya/FreeForGem/releases).
+>
+> **FreeForGemNeb (ffgn) теперь часть FreeForGem.** Майнинг NEB встроен в основной майнер [FreeForGem](https://github.com/pepsykolya/FreeForGem) (`--algo neb`) со всеми его функциями: управление из FFGD, автоподбор, split, интеграция с HiveOS и обновления. Отдельный майнер больше не выпускается (1.0.14 — последняя версия); переходите на [релизы FreeForGem](https://github.com/pepsykolya/FreeForGem/releases).
+
 Нативный GPU-майнер **NEB** (Neural Engine Byte) — монеты на proof-of-work, где попытка майнинга — один целочисленный шаг
 обучения небольшой нейросети (на основной сети — сеть KEP1 на транзитных сигналах Kepler в обоих слотах датасета). Видеокарты NVIDIA; пакеты для HiveOS, Windows и Linux. Комиссия разработчика **1 %**.
 English version — [README.md](README.md).
